@@ -1,0 +1,63 @@
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+.panel {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+}
+canvas {
+  width: 224px;
+  height: 224px;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  touch-action: none;
+}
+.controls {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+button,
+.upload {
+  padding: 0.55rem 0.9rem;
+  border: none;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+.upload input {
+  display: none;
+}
+.toggle {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  user-select: none;
+}
+.result .pred {
+  font-size: 1.25rem;
+}
+.hint {
+  color: #666;
+}
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  canvas {
+    width: 100%;
+    height: auto;
+  }
+}
